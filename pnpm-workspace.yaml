@@ -1,4 +1,8 @@
+allowBuilds:
+  esbuild: true
 minimumReleaseAge: 10080
+minimumReleaseAgeExclude:
+  - '@flarenetwork/flare-tx-verifier-lib@2.0.0'
 trustPolicy: no-downgrade
 trustPolicyExclude:
   - "undici-types@6.19.8"
