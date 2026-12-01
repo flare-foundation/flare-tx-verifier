@@ -1,12 +1,11 @@
 {
   "name": "@flarenetwork/flare-tx-verifier",
-  "version": "1.4.0",
+  "version": "2.0.0",
   "description": "A CLI tool for verifying Flare C-chain and P-chain transactions.",
-  "main": "dist/index.js",
+  "type": "module",
   "files": [
     "/dist"
   ],
-  "types": "dist/index.d.ts",
   "bin": "./dist/index.js",
   "homepage": "https://github.com/flare-foundation/flare-tx-verifier",
   "repository": {
@@ -14,8 +13,8 @@
     "url": "https://github.com/flare-foundation/flare-tx-verifier"
   },
   "scripts": {
-    "verify": "ts-node ./src/index",
-    "build": "rm -rf dist/ && tsc -b && sed -i'' -e '1s;^;#!/usr/bin/env node\\n;' ./dist/index.js",
+    "verify": "tsx src/index",
+    "build": "rm -rf dist/ && tsc -b",
     "typecheck": "tsc --noEmit",
     "lint:check": "biome lint .",
     "lint:fix": "biome lint --write .",
@@ -24,18 +23,21 @@
     "check": "biome check .",
     "check:fix": "biome check --write ."
   },
-  "author": "",
+  "author": "Flare Network",
   "license": "MIT",
+  "engines": {
+    "node": ">=24.0.0"
+  },
   "dependencies": {
-    "@flarenetwork/flare-tx-verifier-lib": "^1.4.0",
-    "clipboardy": "^5.0.2",
-    "web3-utils": "^4.3.3"
+    "@flarenetwork/flare-tx-verifier-lib": "^2.0.0",
+    "clipboardy": "5.0.2",
+    "ethers": "^6.17.0"
   },
   "devDependencies": {
-    "@biomejs/biome": "2.5.9",
-    "@types/node": "^24.13.3",
-    "ts-node": "^10.9.2",
-    "typescript": "^5.9.3"
+    "@biomejs/biome": "2.6.8",
+    "@types/node": "^24.19.2",
+    "tsx": "^4.23.1",
+    "typescript": "^7.0.2"
   },
-  "packageManager": "pnpm@11.25.0+sha512.5cde925b4f075f725eb71fbae18a42ffe784524789f19b61c731cb8721ec28aaee160e01a8d5af4fedb2a42cdbf300efe23db356b0d4a17b4d63e11f8ab7c956"
+  "packageManager": "pnpm@12.18.0+sha512.9d7882d5dc82147ecfc4e062aa34834e0ad0296710a1837a1115ae012127d36b7109e321ac1598a1dd0a65597681b1e99917e12ed0d749eae91187943363beb3"
 }

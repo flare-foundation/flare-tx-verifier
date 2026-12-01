@@ -4,6 +4,34 @@ All notable changes to this project will be documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [2.0.0] - 2026-12-01
+
+### Added
+
+- Currency symbol per network.
+- Readable validation periods.
+- Verification of auto-renewed validator transactions.
+- Delegation fee shown in %.
+
+### Changed
+
+- flare-tx-verifier-lib update.
+- Node.js 24 or later required.
+- Warnings highlighted.
+- Times shown with time zone.
+- Non-zero exit code on failed verification.
+- Colors disabled when output is not a terminal.
+- Dependency updates.
+
+### Fixed
+
+- Previous result shown while new clipboard content is verified or fails verification.
+- Clipboard content with surrounding whitespace not verified.
+
+### Security
+
+- Hidden characters in transaction data made visible.
+
 ## [1.4.0] - 2026-01-23
 
 ### Changed

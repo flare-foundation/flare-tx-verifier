@@ -2,3 +2,4 @@
 /dl
 /node_modules
 .idea
+*.tsbuildinfo

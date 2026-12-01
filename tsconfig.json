@@ -1,21 +1,22 @@
 {
   "compilerOptions": {
+    "rootDir": "src",
     "outDir": "dist",
-    "baseUrl": ".",
-    "module": "commonjs",
-    "target": "ES2015",
-    "lib": ["dom", "es2016"],
-    "declaration": true,
-    "resolveJsonModule": true,
+    "module": "nodenext",
+    "target": "ES2022",
+    "lib": ["es2022"],
+    "types": ["node"],
     "skipLibCheck": true,
     "inlineSourceMap": true,
     "inlineSources": true,
-    "declarationMap": true,
     "noFallthroughCasesInSwitch": true,
+    "strict": false,
     "strictFunctionTypes": true,
     "esModuleInterop": true,
-    "typeRoots": ["./dist/**", "./node_modules/@types"]
+    "resolveJsonModule": true,
+    "typeRoots": ["dist/**", "./node_modules/@types"]
   },
+  "include": ["src"],
   "exclude": ["node_modules", "dist"],
   "typeAcquisition": {
     "enable": true,
